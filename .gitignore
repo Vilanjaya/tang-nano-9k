@@ -1,0 +1,5 @@
+impl/
+*.gprj.user
+
+# This project has its own repository
+riscv_hdmi/
