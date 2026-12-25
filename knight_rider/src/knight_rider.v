@@ -3,7 +3,7 @@ module knight_rider (
     output wire [5:0] led
 );
 
-    localparam MAX_COUNT = 2_700_000;  // 1 second per step
+    localparam MAX_COUNT = 2_700_000;  // 0.1 seconds per step
     
     reg [24:0] counter = 0;
     reg tick = 0;
